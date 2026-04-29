@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell, ReferenceLine } from 'recharts';
 import { Leaf, Trash2, AlertCircle, CheckCircle } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 const EMISSION_FACTORS = {
   Mobil: 0.19,
@@ -62,6 +63,9 @@ const App = () => {
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] p-4 md:p-8 text-slate-800 font-sans">
+      {/* Analytics */}
+      <Analytics />
+      
       {/* Header */}
       <header className="max-w-5xl mx-auto flex justify-between items-center mb-10">
         <div>
@@ -203,6 +207,16 @@ const CustomTooltip = ({ active, payload, label }) => {
     );
   }
   return null;
+};
+
+return (
+    <div className="min-h-screen bg-[#F8FAFC] p-4 md:p-8 text-slate-800 font-sans">
+      {/* ... Header dan Main konten EcoTrack ... */}
+      
+      {/* Letakkan komponen Analytics di bagian paling bawah render */}
+      <Analytics />
+    </div>
+  );
 };
 
 export default App;
