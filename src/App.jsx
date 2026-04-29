@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell, ReferenceLine } from 'recharts';
 import { Leaf, Trash2, AlertCircle, CheckCircle } from 'lucide-react';
-import { Analytics } from "@vercel/analytics/next";
 
 const EMISSION_FACTORS = {
   Mobil: 0.19,
