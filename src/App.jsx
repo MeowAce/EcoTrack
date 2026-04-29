@@ -63,8 +63,6 @@ const App = () => {
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] p-4 md:p-8 text-slate-800 font-sans">
-      {/* Analytics */}
-      <Analytics />
       
       {/* Header */}
       <header className="max-w-5xl mx-auto flex justify-between items-center mb-10">
@@ -188,6 +186,8 @@ const App = () => {
               <div className="flex items-center gap-1"><span className="w-3 h-3 bg-slate-200 rounded-full"></span> Garis Limit</div>
             </div>
           </div>
+          {/* Analytics */}
+      <Analytics />
         </div>
       </main>
     </div>
@@ -207,16 +207,6 @@ const CustomTooltip = ({ active, payload, label }) => {
     );
   }
   return null;
-};
-
-return (
-    <div className="min-h-screen bg-[#F8FAFC] p-4 md:p-8 text-slate-800 font-sans">
-      {/* ... Header dan Main konten EcoTrack ... */}
-      
-      {/* Letakkan komponen Analytics di bagian paling bawah render */}
-      <Analytics />
-    </div>
-  );
 };
 
 export default App;
