@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell, ReferenceLine } from 'recharts';
 import { Leaf, Trash2, AlertCircle, CheckCircle } from 'lucide-react';
 import { Analytics } from '@vercel/analytics/react';
@@ -186,10 +186,9 @@ const App = () => {
               <div className="flex items-center gap-1"><span className="w-3 h-3 bg-slate-200 rounded-full"></span> Garis Limit</div>
             </div>
           </div>
-          {/* Analytics */}
-      <Analytics />
         </div>
       </main>
+      <Analytics />
     </div>
   );
 };
